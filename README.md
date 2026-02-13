@@ -1,1 +1,4 @@
-# Duang-no-cap
+Create Readme file contain:
+1. Project Name : Duang no cap
+2. Features : พิมพ์ชื่อคลิกปุ่มได้/ลุ้นดูดวงกับปุ่มที่รันวิ่งหนีเคอร์เซอร์ ในกรณีที่กดไม่ได้ตัวเว็บจะเสนอมินิเกมขึ้นมาให้เล่นถ้าชนะคำทำนายจะแสดงขึ้น
+3. Color palette : โทนสีฟ้า (#0F2854 #1C4D8D #4988C4 #BDE8F5)
